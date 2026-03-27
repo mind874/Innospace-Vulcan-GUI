@@ -1,0 +1,9 @@
+node_modules
+dist-electron
+dist-renderer
+.vite
+coverage
+release
+.omx
+*.log
+.DS_Store
