@@ -5,7 +5,7 @@ Scope: Bug fixes, UX polish, tests, and docs with **no core behavior changes**
 
 ## Goal
 
-Ship low-risk quality improvements while preserving the current control and safety model of the Innospace Stand Console.
+Ship low-risk quality improvements while preserving the current control and safety model of the Innospace Vulcan GUI.
 
 ## Core Behavior Contract (Must Not Change)
 

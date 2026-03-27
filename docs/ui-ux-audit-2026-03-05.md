@@ -1,4 +1,4 @@
-# UI/UX Audit — Innospace Stand Console
+# UI/UX Audit — Innospace Vulcan GUI
 
 Date: 2026-03-05  
 Scope: `src/App.tsx`, `src/styles.css` (tab shell, global interaction styles, responsive behavior)

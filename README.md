@@ -1,6 +1,6 @@
-# Innospace Stand Console
+# Innospace Vulcan GUI
 
-Electron + React + TypeScript control software for a stand controller connected directly to the stand-side laptop over USB serial.
+Electron + React + TypeScript control software for the Innospace Vulcan stand controller connected directly to the stand-side laptop over USB serial.
 
 ## Current Architecture
 

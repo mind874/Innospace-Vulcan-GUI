@@ -1,8 +1,8 @@
 {
-  "name": "innospace-gui",
+  "name": "innospace-vulcan-gui",
   "version": "0.1.0-beta",
   "private": true,
-  "description": "Innospace fluid stand control dashboard",
+  "description": "Innospace Vulcan stand control dashboard",
   "main": "dist-electron/main.cjs",
   "type": "module",
   "scripts": {
@@ -51,8 +51,8 @@
     "wait-on": "^9.0.4"
   },
   "build": {
-    "appId": "com.innospace.gui",
-    "productName": "Innospace GUI",
+    "appId": "com.innospace.vulcan.gui",
+    "productName": "Innospace Vulcan GUI",
     "directories": {
       "buildResources": "build",
       "output": "release"

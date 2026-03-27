@@ -54,7 +54,7 @@ export function App(): JSX.Element {
     <main className="app-shell">
       <header className="app-header">
         <div className="app-title-wrap">
-          <h1 className="app-title">Innospace Stand Console</h1>
+          <h1 className="app-title">Innospace Vulcan GUI</h1>
         </div>
         <div className="header-right">
           <nav className="nav-tabs" aria-label="Primary views" role="tablist">
