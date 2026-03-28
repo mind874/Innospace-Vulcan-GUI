@@ -1,6 +1,6 @@
 {
   "name": "innospace-vulcan-gui",
-  "version": "0.1.0-beta",
+  "version": "0.1.1-beta",
   "private": true,
   "description": "Innospace Vulcan stand control dashboard",
   "main": "dist-electron/main.cjs",
